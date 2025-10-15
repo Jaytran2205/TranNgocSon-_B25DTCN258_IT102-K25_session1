@@ -1,0 +1,88 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram id="quadratic-equation-flowchart" name="Flowchart-GiaiPTBac2">
+    <mxGraphModel dx="2131" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="Bắt đầu" style="shape=ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="input" value="Nhập a, b, c" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="280" y="180" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="a = 0 ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="350" y="280" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="linear" value="Giải phương trình bậc nhất: bx + c = 0" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry y="390" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="delta_calc" value="Tính Δ = b² - 4ac" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="630" y="290" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="Δ &lt; 0 ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="520" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="no_solution" value="Xuất: &quot;Phương trình vô nghiệm thực&quot;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-520" y="930" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="Δ = 0 ?" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="570" y="660" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="double_root" value="Xuất: &quot;x = -b / (2a)&quot; (nghiệm kép)" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="-170" y="840" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="two_roots" value="Xuất: &quot;x₁,₂ = (-b ± √Δ) / (2a)&quot;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="810" y="840" width="320" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="Kết thúc" style="shape=ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="360" y="840" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="start" target="input" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="input" target="d1" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d1" target="linear" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d1" target="delta_calc" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="delta_calc" target="d2" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d2" target="no_solution" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="-115" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d2" target="d3" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="Đúng" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d3" target="double_root" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="-640" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="Sai" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="d3" target="two_roots" edge="1">
+          <mxGeometry as="geometry">
+            <mxPoint x="130" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="linear" target="end" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="no_solution" target="end" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="double_root" target="end" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;loopDirection=0;html=1;" parent="1" source="two_roots" target="end" edge="1">
+          <mxGeometry as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
